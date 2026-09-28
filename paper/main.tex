@@ -22,6 +22,7 @@
 \usepackage[hidelinks]{hyperref}
 \def\UrlBreaks{\do\/\do-}
 \usepackage[capitalize]{cleveref}
+\usepackage{pdfpages}
 \raggedbottom  % do not stretch a short column to the full height
 \providecommand{\etal}{et al.}
 
@@ -451,5 +452,7 @@ I am grateful for his reading of a draft.
 \IfFileExists{ieeenat_fullname.bst}{\bibliographystyle{ieeenat_fullname}}{\bibliographystyle{plainnat}}
 \bibliography{refs}
 }
+
+\IfFileExists{supp.pdf}{\clearpage\includepdf[pages=-]{supp.pdf}}{}
 
 \end{document}
