@@ -1,19 +1,24 @@
-% CausalVis paper, CVPR 2027 submission draft.
-% Compile in Overleaf: open the official CVPR author kit, then replace its main.tex with this
-% file and add refs.bib and the figures/ folder. Without cvpr.sty the fallback below still
-% compiles, so the draft can be read before the kit is added.
-\documentclass[10pt,twocolumn,letterpaper]{article}
+% CausalVis. One source, three builds, chosen by marker files beside this one:
+%   ANONYMOUS  double blind: no author block, no acknowledgements, no repository link
+%   TMLR       single column in the TMLR style, appendix inside the same PDF
+%   neither    the named arXiv version
+% See BUILDS.md.
+\IfFileExists{TMLR}{\documentclass[10pt]{article}}%
+                   {\documentclass[10pt,twocolumn,letterpaper]{article}}
 
-% A file named ANONYMOUS next to this one selects the anonymous conference build:
-% no author block, no acknowledgements, no repository link, no appended supplement.
 \newif\ifanon
 \IfFileExists{ANONYMOUS}{\anontrue}{\anonfalse}
+\newif\iftmlr
+\IfFileExists{TMLR}{\tmlrtrue}{\tmlrfalse}
 
 %%%%%%%%% PAPER ID - update once OpenReview assigns one
 \def\paperID{*****}
 \def\confName{CVPR}
 \def\confYear{2027}
 
+\iftmlr
+  \usepackage{tmlr}%  hides the authors; [accepted] or [preprint] de-anonymises
+\else
 \IfFileExists{cvpr.sty}{%
   \ifanon\usepackage[review]{cvpr}\else\usepackage{cvpr}\fi%
 }{%
@@ -23,6 +28,7 @@
   \usepackage{times}%
   \usepackage[numbers,sort&compress]{natbib}%
 }
+\fi
 \usepackage{graphicx}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
@@ -31,14 +37,35 @@
 \usepackage[hidelinks]{hyperref}
 \def\UrlBreaks{\do\/\do-}
 \usepackage[capitalize]{cleveref}
-\ifanon\else\usepackage{pdfpages}\fi  % clashes with cvpr.sty, and unused there
+\IfFileExists{cvpr.sty}{}{\usepackage{pdfpages}}  % cvpr.sty inlines eso-pic and clashes
 \raggedbottom  % do not stretch a short column to the full height
 \providecommand{\etal}{et al.}
+% TMLR cites by author and year, and the text is written for parenthetical citations.
+\iftmlr\let\oldcite\cite\renewcommand{\cite}[1]{\citep{#1}}\fi
+% \namecite{Ding}{key} names the authors in the sentence: "Ding et al. [19]" with
+% numbered citations, "Ding et al. (2021a)" where the style already prints the name.
+\iftmlr
+  \newcommand{\namecite}[2]{\citet{#2}}
+\else
+  \newcommand{\namecite}[2]{#1 \etal~\oldcitecompat{#2}}
+  \newcommand{\oldcitecompat}[1]{\cite{#1}}
+\fi
 
 \newcommand{\sys}{CausalVis}
-\newcommand{\figfile}[2]{\IfFileExists{figures/#1}{\includegraphics{figures/#1}}{\fbox{\parbox[c][#2][c]{0.95\linewidth}{\centering\small figure file \texttt{#1} (see FIGURES.md)}}}}
+\iftmlr
+  % one column of 6.5in: a CVPR spread overflows and a CVPR column looks lost
+  \newcommand{\figfile}[2]{\IfFileExists{figures/#1}%
+    {\includegraphics[width=\linewidth]{figures/#1}}%
+    {\fbox{\parbox[c][#2][c]{0.95\linewidth}{\centering\small figure file \texttt{#1}}}}}
+\else
+  \newcommand{\figfile}[2]{\IfFileExists{figures/#1}{\includegraphics{figures/#1}}{\fbox{\parbox[c][#2][c]{0.95\linewidth}{\centering\small figure file \texttt{#1} (see FIGURES.md)}}}}
+\fi
 
-\title{Better Physics, Same Score: What an Auditable Counterfactual Engine\\Reveals About CLEVRER}
+\iftmlr  % one column: let the title wrap on its own
+  \title{Better Physics, Same Score: What an Auditable Counterfactual Engine Reveals About CLEVRER}
+\else
+  \title{Better Physics, Same Score: What an Auditable Counterfactual Engine\\Reveals About CLEVRER}
+\fi
 \ifanon
   \author{Anonymous submission}
 \else
@@ -64,8 +91,10 @@ Across 13 simulators, a 2.2$\times$ range in rollout error moves the counterfact
 Two choices that involve no physics matter more: when objects are handed to the simulator (1.2 points) and whether the simulation continues past the end of the video (4.6 points).
 Of the correct answers that can be checked against the annotation, 98.2\% rest on a real recorded event.
 We also find that CLEVRER's ``responsible'' labels contradict its own counterfactual answers in 35\% of cases, while a counterfactual test agrees better with human judgments.
-\ifanon Code, checkpoints and the per-answer records of every reported run will be released.
-\else Code, checkpoints and the per-answer records of every reported run are at {\small \url{https://github.com/bukhari-hamzamukhtar/CausalVis}}.
+\ifanon Code, checkpoints and the per-answer records of every reported run will be released.
+
+\else Code, checkpoints and the per-answer records of every reported run are at {\small \url{https://github.com/bukhari-hamzamukhtar/CausalVis}}.
+
 \fi
 Our study suggests that counterfactual video benchmarks should report the evidence behind each answer alongside its accuracy.
 \end{abstract}
@@ -82,7 +111,7 @@ However, an accuracy number does not tell us which part of a system earned it, o
 Recent audits show why this matters.
 Frontier vision-language models often answer CLEVRER questions correctly without grounding in perception or physics~\cite{bagdonaviciute2025physics}, and 35\% of the correct answers of mid-tier models rest on physically invalid traces~\cite{bourigault2026words}.
 Audits of other video benchmarks found that single frames or shortcuts explain much of the score~\cite{buch2022revisiting,krojer2025mvp,radsch2026verified}.
-For CLEVRER, Ding \etal~\cite{ding2021aloe} observed that about half of the counterfactual questions remove an object that never collides.
+For CLEVRER, \namecite{Ding}{ding2021aloe} observed that about half of the counterfactual questions remove an object that never collides.
 What the counterfactual score measures has not been tested directly.
 
 In this work, we build \sys{}, an engine that answers counterfactual questions with the three steps of a counterfactual~\cite{pearl2009causality}: abduction, action and prediction.
@@ -125,7 +154,7 @@ PhysMind~\cite{yang2026physmind} builds one reusable executable world per video 
 The one-world-per-video design is therefore established, and our engine is another instance of it.
 What we add is an interchangeable simulator and the use of the engine as an instrument: we measure how much of the benchmark score the physics explains, which none of this prior work set out to do.
 Beyond CLEVRER, ComPhy~\cite{chen2022comphy} adds hidden mass and charge, CoPhy~\cite{baradel2020cophy,janny2022filtered} asks for counterfactual trajectories under hidden confounders, and CLEVRER-Humans~\cite{mao2022clevrerhumans} collects human causal judgments.
-Other benchmarks test causal consistency~\cite{ates2022craft,foss2025causalvqa,begiristain2026cronos} or physical prediction~\cite{bear2021physion,tung2023physionpp,bordes2025intphys2}; Melnik \etal~\cite{melnik2023benchmarks} survey them.
+Other benchmarks test causal consistency~\cite{ates2022craft,foss2025causalvqa,begiristain2026cronos} or physical prediction~\cite{bear2021physion,tung2023physionpp,bordes2025intphys2}; \namecite{Melnik}{melnik2023benchmarks} survey them.
 
 \paragraph{Learned physical simulators.}
 Graph-based simulators learn pairwise messages or forces~\cite{battaglia2016interaction,li2019propnet,sanchez2020gns}.
@@ -134,7 +163,7 @@ Inverse graphics recovers physical state by matching a renderer to images~\cite{
 Our learned simulator follows the energy-based line and adds friction by operator splitting~\cite{hairer2006geometric}.
 
 \paragraph{Auditing benchmarks and answers.}
-Buch \etal~\cite{buch2022revisiting} showed that a model which sees a single frame does well on many video-language tasks; minimal video pairs~\cite{krojer2025mvp} remove such shortcuts, and Physics-IQ Verified~\cite{radsch2026verified} audits a benchmark for video generators~\cite{motamed2026physicsiq}.
+\namecite{Buch}{buch2022revisiting} showed that a model which sees a single frame does well on many video-language tasks; minimal video pairs~\cite{krojer2025mvp} remove such shortcuts, and Physics-IQ Verified~\cite{radsch2026verified} audits a benchmark for video generators~\cite{motamed2026physicsiq}.
 Video generators fail to learn physical laws outside their training data~\cite{kang2025howfar}, while self-supervised video models show some intuitive physics~\cite{garrido2025intuitive}.
 Vision-language models answer physics questions without grounding~\cite{chow2025physbench,bagdonaviciute2025physics,bourigault2026words}.
 Grounding language models in a simulator improves physical reasoning~\cite{liu2023mindseye,cherian2026llmphy,balazadeh2025pcb}.
@@ -461,12 +490,15 @@ An AI coding assistant was used for implementation support and for language edit
 \fi
 
 {\small
+\iftmlr\bibliographystyle{tmlr}\else
 \IfFileExists{ieeenat_fullname.bst}{\bibliographystyle{ieeenat_fullname}}{\bibliographystyle{plainnat}}
+\fi
 \bibliography{refs}
 }
 
-\ifanon\else  % CVPR takes supplementary material as a separate upload
-\IfFileExists{supp.pdf}{\clearpage\includepdf[pages=-]{supp.pdf}}{}
-\fi
+% CVPR takes supplementary material as a separate upload; TMLR and arXiv want it here.
+\IfFileExists{cvpr.sty}{}{%
+  \IfFileExists{supp.pdf}{\clearpage\includepdf[pages=-]{supp.pdf}}{}%
+}
 
 \end{document}
