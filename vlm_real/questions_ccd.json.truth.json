@@ -1,0 +1,2402 @@
+{
+ "000006": {
+  "onset": 46,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000010": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000021": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000027": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000031": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000032": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000034": {
+  "onset": 42,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000035": {
+  "onset": 49,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000040": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000041": {
+  "onset": 47,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000044": {
+  "onset": 35,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000046": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000048": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000050": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000051": {
+  "onset": 45,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000052": {
+  "onset": 45,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000054": {
+  "onset": 38,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000059": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000063": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000069": {
+  "onset": 44,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000074": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000075": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000078": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000080": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000082": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000083": {
+  "onset": 36,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000084": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000085": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000086": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000087": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000088": {
+  "onset": 40,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000089": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000090": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000091": {
+  "onset": 43,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000092": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000093": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000095": {
+  "onset": 35,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000103": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000112": {
+  "onset": 44,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000115": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000122": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000125": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000128": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000132": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000139": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000145": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000147": {
+  "onset": 49,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000148": {
+  "onset": 33,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000160": {
+  "onset": 40,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000165": {
+  "onset": 47,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000172": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000180": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000189": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000195": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000200": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000205": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000207": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000208": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000210": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000212": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000216": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000217": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000220": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000221": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000225": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000226": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000229": {
+  "onset": 40,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000231": {
+  "onset": 43,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000238": {
+  "onset": 43,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000239": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000242": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000256": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000257": {
+  "onset": 50,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000262": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000268": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000269": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000289": {
+  "onset": 42,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000291": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000293": {
+  "onset": 42,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000296": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000297": {
+  "onset": 36,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000305": {
+  "onset": 49,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000307": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000310": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000314": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000320": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000321": {
+  "onset": 48,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000324": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000326": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000331": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000340": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000341": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000344": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000345": {
+  "onset": 35,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000348": {
+  "onset": 44,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000357": {
+  "onset": 35,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000359": {
+  "onset": 38,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000361": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000369": {
+  "onset": 43,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000371": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000372": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000376": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000378": {
+  "onset": 35,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000380": {
+  "onset": 48,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000383": {
+  "onset": 33,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000384": {
+  "onset": 33,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000385": {
+  "onset": 50,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000387": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000388": {
+  "onset": 49,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000389": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000391": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000392": {
+  "onset": 36,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000395": {
+  "onset": 33,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000396": {
+  "onset": 37,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000397": {
+  "onset": 43,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000401": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000408": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000411": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000416": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000418": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000430": {
+  "onset": 50,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000447": {
+  "onset": 48,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000455": {
+  "onset": 47,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000456": {
+  "onset": 48,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000461": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000464": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000470": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000473": {
+  "onset": 50,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000474": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000486": {
+  "onset": 50,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000492": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000500": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000502": {
+  "onset": 46,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000503": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000504": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000505": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000506": {
+  "onset": 49,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000507": {
+  "onset": 42,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000508": {
+  "onset": 44,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000509": {
+  "onset": 49,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000510": {
+  "onset": 41,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000511": {
+  "onset": 33,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000512": {
+  "onset": 45,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000513": {
+  "onset": 43,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000518": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000526": {
+  "onset": 36,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000531": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000534": {
+  "onset": 38,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000536": {
+  "onset": 44,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000537": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000540": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000550": {
+  "onset": 45,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000552": {
+  "onset": 44,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000553": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000556": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000557": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000560": {
+  "onset": 46,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000563": {
+  "onset": 42,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000564": {
+  "onset": 49,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000567": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000568": {
+  "onset": 47,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000580": {
+  "onset": 44,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000583": {
+  "onset": 45,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000586": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000592": {
+  "onset": 44,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000593": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000594": {
+  "onset": 46,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000596": {
+  "onset": 34,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000599": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000610": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000616": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000619": {
+  "onset": 34,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000620": {
+  "onset": 50,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000624": {
+  "onset": 35,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000625": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000626": {
+  "onset": 45,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000627": {
+  "onset": 38,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000637": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000638": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000643": {
+  "onset": 42,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000645": {
+  "onset": 38,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000647": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000648": {
+  "onset": 41,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000649": {
+  "onset": 44,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000650": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000652": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000653": {
+  "onset": 47,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000659": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000661": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000662": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000663": {
+  "onset": 33,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000674": {
+  "onset": 50,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000675": {
+  "onset": 37,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000678": {
+  "onset": 49,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000696": {
+  "onset": 47,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "000701": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000704": {
+  "onset": 41,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000705": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000718": {
+  "onset": 47,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000719": {
+  "onset": 45,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000721": {
+  "onset": 41,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000724": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000725": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000729": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000730": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000731": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000739": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000745": {
+  "onset": 33,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000747": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000759": {
+  "onset": 33,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000767": {
+  "onset": 41,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000772": {
+  "onset": 47,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000774": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000775": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000782": {
+  "onset": 33,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000784": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000790": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000801": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000808": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000812": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000822": {
+  "onset": 46,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000825": {
+  "onset": 45,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000828": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "000829": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000832": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000833": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000836": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000841": {
+  "onset": 48,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000848": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000859": {
+  "onset": 41,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000866": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000870": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000873": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000875": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000879": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000880": {
+  "onset": 32,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000887": {
+  "onset": 41,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000891": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000895": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000911": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000918": {
+  "onset": 35,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000930": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000931": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "000934": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000935": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000938": {
+  "onset": 41,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000942": {
+  "onset": 35,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000945": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000948": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000956": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000961": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "000967": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000983": {
+  "onset": 48,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000986": {
+  "onset": 44,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "000989": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "000990": {
+  "onset": 38,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "000991": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "000999": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001001": {
+  "onset": 49,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001014": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001017": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001018": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001019": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001028": {
+  "onset": 39,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "001030": {
+  "onset": 50,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001038": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001039": {
+  "onset": 38,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001045": {
+  "onset": 37,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001048": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001052": {
+  "onset": 41,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001053": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001060": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001062": {
+  "onset": 49,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001064": {
+  "onset": 44,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001068": {
+  "onset": 46,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001071": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001077": {
+  "onset": 46,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001078": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001080": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001085": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001088": {
+  "onset": 47,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001095": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001100": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "001101": {
+  "onset": 41,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001110": {
+  "onset": 35,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001112": {
+  "onset": 35,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001113": {
+  "onset": 46,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001115": {
+  "onset": 42,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001123": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001125": {
+  "onset": 46,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001126": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001127": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001130": {
+  "onset": 37,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001132": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001133": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001134": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001137": {
+  "onset": 50,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "001138": {
+  "onset": 34,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001149": {
+  "onset": 40,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001152": {
+  "onset": 46,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001154": {
+  "onset": 48,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001155": {
+  "onset": 31,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001159": {
+  "onset": 40,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001163": {
+  "onset": 41,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001165": {
+  "onset": 45,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001166": {
+  "onset": 35,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001167": {
+  "onset": 40,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001168": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001176": {
+  "onset": 50,
+  "ego": 0,
+  "night": 1,
+  "adverse": 1
+ },
+ "001178": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001179": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001182": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001194": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001195": {
+  "onset": 49,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001202": {
+  "onset": 40,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001204": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001206": {
+  "onset": 32,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001209": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001210": {
+  "onset": 36,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001211": {
+  "onset": 48,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001218": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001220": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001224": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001226": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001233": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001235": {
+  "onset": 39,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001237": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001239": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001246": {
+  "onset": 44,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001247": {
+  "onset": 37,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001249": {
+  "onset": 47,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001251": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001258": {
+  "onset": 36,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001260": {
+  "onset": 47,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001266": {
+  "onset": 49,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001268": {
+  "onset": 44,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001270": {
+  "onset": 47,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001271": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001274": {
+  "onset": 48,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001278": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001280": {
+  "onset": 46,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001292": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001299": {
+  "onset": 42,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001300": {
+  "onset": 36,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001311": {
+  "onset": 49,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001312": {
+  "onset": 35,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001323": {
+  "onset": 41,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001326": {
+  "onset": 48,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001335": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001338": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001339": {
+  "onset": 47,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001340": {
+  "onset": 33,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001342": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001345": {
+  "onset": 33,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001352": {
+  "onset": 35,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001353": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001356": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001364": {
+  "onset": 31,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001366": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001367": {
+  "onset": 32,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001371": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001372": {
+  "onset": 39,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001376": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001385": {
+  "onset": 39,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001386": {
+  "onset": 33,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001390": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001395": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001402": {
+  "onset": 48,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001403": {
+  "onset": 32,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001408": {
+  "onset": 43,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001411": {
+  "onset": 48,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001415": {
+  "onset": 38,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001417": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001418": {
+  "onset": 34,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001421": {
+  "onset": 44,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001426": {
+  "onset": 37,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001430": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001432": {
+  "onset": 46,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001434": {
+  "onset": 34,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001436": {
+  "onset": 37,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001437": {
+  "onset": 37,
+  "ego": 0,
+  "night": 1,
+  "adverse": 0
+ },
+ "001439": {
+  "onset": 40,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001450": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001459": {
+  "onset": 41,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001461": {
+  "onset": 50,
+  "ego": 1,
+  "night": 0,
+  "adverse": 0
+ },
+ "001462": {
+  "onset": 50,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001464": {
+  "onset": 38,
+  "ego": 1,
+  "night": 1,
+  "adverse": 1
+ },
+ "001466": {
+  "onset": 31,
+  "ego": 0,
+  "night": 0,
+  "adverse": 0
+ },
+ "001472": {
+  "onset": 41,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001473": {
+  "onset": 45,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001474": {
+  "onset": 40,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001475": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001479": {
+  "onset": 31,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001480": {
+  "onset": 46,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001481": {
+  "onset": 34,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001485": {
+  "onset": 42,
+  "ego": 1,
+  "night": 1,
+  "adverse": 0
+ },
+ "001487": {
+  "onset": 49,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001488": {
+  "onset": 35,
+  "ego": 0,
+  "night": 0,
+  "adverse": 1
+ },
+ "001492": {
+  "onset": 39,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ },
+ "001496": {
+  "onset": 46,
+  "ego": 1,
+  "night": 0,
+  "adverse": 1
+ }
+}
