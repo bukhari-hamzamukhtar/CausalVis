@@ -91,8 +91,8 @@ def main():
     fig.patch.set_facecolor("white")
     T = lambda x, y, t, **kw: fig.text(x, y, t, va="top", **kw)
 
-    T(0.07, 0.965, "Removing the video flips the model's answer\n"
-                   "on 59% of questions",
+    T(0.07, 0.965, "Does the model use the video?\n"
+                   "Removing it flips the answer on 59% of questions",
       fontsize=15, fontweight="bold", linespacing=1.4)
     T(0.07, 0.918, "Qwen2.5-VL-7B-Instruct  ·  CLEVRER counterfactual questions (rendered video)  ·  "
                    "930 questions / 3,332 options  ·  greedy, seed 0",
@@ -104,7 +104,7 @@ def main():
       "The same question is put to the model twice. Once with 16 frames of the video, once with the\n"
       "frames removed and a sentence saying the video cannot be seen. Nothing else changes. With the\n"
       "frames the model answers \"no\" to every event; without them it answers \"yes\" to every event.\n"
-      "It is responding to the presence of images rather than to their content.",
+      "Its answer here tracks whether images are attached more closely than what those images show.",
       fontsize=9.5, linespacing=1.6)
 
     T(0.07, 0.780, "Worked example   (CLEVRER video %d, question %s)" % EXAMPLE,
@@ -175,17 +175,18 @@ def main():
 
     T(0.07, 0.154, "Why it matters", fontsize=11, fontweight="bold")
     T(0.07, 0.133,
-      "The model is not reading the scene at all. Accuracy alone hides this, because 54.4% looks like\n"
-      "partial competence while it is in fact a constant answer. The clips are rendered, which is what\n"
-      "makes the labels exact, but the blind comparison needs no labels and no particular dataset. Ask\n"
-      "any model the same question twice, once with the images and once without. If the answers do not\n"
-      "change, it was never looking. A deployed system can run that check on its own data.",
+      "On these questions the answer does not depend on what the frames show, and accuracy alone hides\n"
+      "that: 54.4% reads as partial competence while it matches a constant \"no\". The clips are rendered,\n"
+      "which is what makes the labels exact, but the blind comparison needs no labels and no particular\n"
+      "dataset. Ask any model the same question twice, with the images and without. If the score barely\n"
+      "moves, the images were not doing the work. Any deployment can run that check on its own data.",
       fontsize=9, linespacing=1.6)
 
-    T(0.07, 0.056,
+    T(0.07, 0.048,
       "Reproducibility  ·  Qwen2.5-VL-7B-Instruct, 16 uniformly sampled frames, greedy decoding, "
-      "seed 0, one T4.\n1,859 prompts, every answer cached and keyed by model, seed, prompt and frame "
-      "name. Code and the full\nanswer log are released with the paper this baseline was built for.",
+      "seed 0, one T4. One\nmodel, one seed, one question set, so nothing here is a claim about other "
+      "models. 1,859 prompts, every answer\nis cached and keyed by model, seed, prompt and frame name. "
+      "Code and the log are released with the paper.",
       fontsize=8, color="#666666", linespacing=1.6)
 
     with PdfPages(OUT) as pdf:
