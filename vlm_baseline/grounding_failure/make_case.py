@@ -94,7 +94,7 @@ def main():
     T(0.07, 0.965, "Removing the video flips the model's answer\n"
                    "on 59% of questions",
       fontsize=15, fontweight="bold", linespacing=1.4)
-    T(0.07, 0.918, "Qwen2.5-VL-7B-Instruct  ·  CLEVRER counterfactual questions  ·  "
+    T(0.07, 0.918, "Qwen2.5-VL-7B-Instruct  ·  CLEVRER counterfactual questions (rendered video)  ·  "
                    "930 questions / 3,332 options  ·  greedy, seed 0",
       fontsize=8.5, color="#444444")
     fig.add_artist(plt.Line2D([0.07, 0.93], [0.903, 0.903], color="#cccccc", lw=0.8))
@@ -171,15 +171,16 @@ def main():
     T(0.07, 0.192,
       "Accuracy per option on the same 3,332 options. Seeing the video is worth 0.3 points over a\n"
       "constant \"no\". A physics engine on the same options scores 89.9%.",
-      fontsize=9, color="#444444", linespacing=1.6)
+      fontsize=9, color="#444444", linespacing=1.5)
 
-    T(0.07, 0.150, "Why it matters", fontsize=11, fontweight="bold")
-    T(0.07, 0.128,
+    T(0.07, 0.154, "Why it matters", fontsize=11, fontweight="bold")
+    T(0.07, 0.133,
       "The model is not reading the scene at all. Accuracy alone hides this, because 54.4% looks like\n"
-      "partial competence while it is in fact a constant answer. Any deployment that trusts a grounded\n"
-      "answer, and any benchmark that reports only accuracy, would miss it. The blind condition is the\n"
-      "diagnostic that catches it, and it costs one extra run.",
-      fontsize=9.5, linespacing=1.6)
+      "partial competence while it is in fact a constant answer. The clips are rendered, which is what\n"
+      "makes the labels exact, but the blind comparison needs no labels and no particular dataset. Ask\n"
+      "any model the same question twice, once with the images and once without. If the answers do not\n"
+      "change, it was never looking. A deployed system can run that check on its own data.",
+      fontsize=9, linespacing=1.6)
 
     T(0.07, 0.056,
       "Reproducibility  ·  Qwen2.5-VL-7B-Instruct, 16 uniformly sampled frames, greedy decoding, "
