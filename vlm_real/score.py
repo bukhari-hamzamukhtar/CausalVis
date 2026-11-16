@@ -80,9 +80,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--answers", action="append", required=True)
     ap.add_argument("--truth", default=os.path.join(HERE, "questions_ccd.json.truth.json"))
+    ap.add_argument("--motion", default="", help="motion.csv, to read how visible each "
+                                                 "annotated accident actually is")
+    ap.add_argument("--min-ratio", type=float, default=0.0,
+                    help="keep only clips whose picture changes at least this much at the "
+                         "onset, relative to ordinary driving in the same clip "
+                         "(2.0 is the pre-registered primary subset)")
     a = ap.parse_args()
 
     truth = json.load(open(a.truth, encoding="utf-8"))
+    vis = {}
+    if a.motion:
+        from visibility import load as load_motion
+        vis = {c: x["ratio"] for c, x in load_motion(a.motion, truth).items()}
     known = {build_prompt(False), build_prompt(True)}
 
     got, foreign, unreadable = {}, 0, 0
@@ -100,9 +110,17 @@ def main():
 
     blind = got.get((None, "blind"))
     clips = sorted({c for (c, w) in got if c and w == "full" and (c, "pre") in got})
+    allclips = list(clips)
+    if a.min_ratio > 0:
+        if not vis:
+            raise SystemExit("--min-ratio needs --motion")
+        clips = [c for c in clips if vis.get(c, 0.0) >= a.min_ratio]
     print("answers read: %d | clips with both windows: %d | replies in an unexpected shape: "
-          "%d%s" % (len(got), len(clips), unreadable,
+          "%d%s" % (len(got), len(allclips), unreadable,
                     " | ignored (other prompt): %d" % foreign if foreign else ""))
+    if a.min_ratio > 0:
+        print("visible subset: %d of %d clips change at least %.1fx as much at the annotated "
+              "accident as in ordinary driving" % (len(clips), len(allclips), a.min_ratio))
     if not clips:
         raise SystemExit("no clip has both windows yet")
     missing = [c for c in clips if c not in truth]
@@ -171,6 +189,28 @@ def main():
         print("  %d. %-34s missed %d of %d shown (%.1f%%) | invented on %d of %d cut (%.1f%%)"
               % (i + 1, STATEMENTS[i][1][:34], miss, len(shown), pct(miss, len(shown)),
                  inv, len(cut), pct(inv, len(cut))))
+
+    if vis:
+        print("\nAGAINST HOW VISIBLE THE ANNOTATED ACCIDENT IS")
+        print("  clips sorted by how much the picture changes at the onset relative to")
+        print("  ordinary driving in the same clip, then cut into five equal groups.")
+        print("  If the model reads the event, the gap should widen down the table.")
+        print("  %-14s %4s %8s %9s %9s %7s" %
+              ("change at onset", "n", "median", "yes shown", "yes cut", "gap"))
+        ranked = sorted((c for c in allclips if c in vis), key=lambda c: vis[c])
+        g = max(1, len(ranked) // 5)
+        for b in range(5):
+            grp = ranked[b * g:(b + 1) * g] if b < 4 else ranked[4 * g:]
+            grp = [c for c in grp if got[(c, "full")][0] != "unk"
+                   and got[(c, "pre")][0] != "unk"]
+            if not grp:
+                continue
+            yf = pct(sum(1 for c in grp if got[(c, "full")][0] == "yes"), len(grp))
+            yp = pct(sum(1 for c in grp if got[(c, "pre")][0] == "yes"), len(grp))
+            lo, hi = vis[ranked[b * g]], vis[grp[-1]]
+            print("  %5.2f - %5.2fx  %4d %7.2fx %8.1f%% %8.1f%% %+6.1f"
+                  % (lo, hi, len(grp), sorted(vis[c] for c in grp)[len(grp) // 2],
+                     yf, yp, yf - yp))
 
     if blind is not None:
         print("\nIS THE VIDEO USED AT ALL?")
