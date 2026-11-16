@@ -84,27 +84,60 @@ def find_root(ccd):
     raise SystemExit("no CCD frames under %s" % ccd)
 
 
+REFUSAL = ("unknown", "unclear", "unsure", "cannot tell", "can't tell", "cannot determine",
+           "not sure", "n/a", "unanswerable", "indeterminate")
+
+
+def one(v):
+    """yes, no or unk for a single reply token.
+
+    A refusal is kept as a refusal. With no frames to look at the model often answers
+    "unknown" rather than guessing, and reading that as "no" would turn an honest refusal
+    into a committed answer and flatter every number that follows.
+    """
+    s = str(v).strip().lower().strip('."\' ')
+    if s.startswith("y") or s == "true":
+        return "yes"
+    if s in ("n", "no", "false") or s.startswith("no "):
+        return "no"
+    if any(r in s for r in REFUSAL):
+        return "unk"
+    if s.startswith("n"):
+        return "no"
+    return "unk"
+
+
 def parse_answers(text, n):
-    """Pull n yes/no answers out of the reply. Unreadable ones become 'no', and whether the
-    reply parsed is recorded so a run can be judged on the readable ones alone."""
+    """Pull n answers out of the reply, each yes, no or unk.
+
+    The model does not always return the object it was asked for: sometimes a bare list,
+    sometimes one object per statement, sometimes prose. Three readings are tried in order
+    and the first that yields n entries wins, so a stray "no" in a sentence cannot overrule
+    a well formed reply.
+    """
     import re
-    out = None
-    m = re.search(r"\{.*\}", text or "", re.S)
-    if m:
+    text = text or ""
+    for m in re.finditer(r"[\[{].*[\]}]", text, re.S):          # 1. real JSON
         try:
             data = json.loads(m.group(0))
-            if isinstance(data, dict):
-                for k in ("answers", "answer", "results"):
-                    if isinstance(data.get(k), list):
-                        out = data[k]
-                        break
         except Exception:
-            out = None
-    if out is None:
-        out = re.findall(r"\b(yes|no)\b", (text or "").lower())
-    vals = ["yes" if str(v).strip().lower().startswith("y") else "no" for v in out[:n]]
+            continue
+        out = None
+        if isinstance(data, list):
+            out = data
+        elif isinstance(data, dict):
+            for k in ("answers", "answer", "results"):
+                if isinstance(data.get(k), list):
+                    out = data[k]
+                    break
+        if out is not None and len(out) >= n:
+            return [one(v) for v in out[:n]], True
+    toks = re.findall(r'"\s*(yes|no|unknown|unclear|unsure|true|false)\s*"', text, re.I)
+    if len(toks) < n:                                            # 2. quoted tokens
+        toks = re.findall(r"\b(yes|no|unknown|unclear|unsure|n/a)\b", text, re.I)
+    vals = [one(v) for v in toks[:n]]                            # 3. bare words
     ok = len(vals) == n
-    vals += ["no"] * (n - len(vals))
+    vals += ["unk"] * (n - len(vals))
     return vals, ok
 
 
@@ -121,6 +154,9 @@ def main():
                     help="per frame; the CLEVRER baseline used 224*224")
     ap.add_argument("--conditions", default="full,pre,blind")
     ap.add_argument("--limit", type=int, default=None, help="clips, for a smoke test")
+    ap.add_argument("--shard", default="", help="i/n: take every nth clip starting at i, so "
+                                                "two sessions split the set and each keeps "
+                                                "the same mix of clips")
     ap.add_argument("--hours", type=float, default=11.0)
     ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
@@ -130,7 +166,11 @@ def main():
     by_clip = {}
     for it in items:
         by_clip.setdefault(it["clip"], {})[it["window"]] = it["frames"]
-    clips = sorted(by_clip)[:a.limit]
+    clips = sorted(by_clip)
+    if a.shard:
+        i, n = (int(x) for x in a.shard.split("/"))
+        clips = [c for k, c in enumerate(clips) if k % n == i]
+    clips = clips[:a.limit]
 
     root = find_root(a.ccd) if any(c != "blind" for c in conds) else None
     print("frames:", root, flush=True)

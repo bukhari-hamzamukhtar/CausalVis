@@ -24,6 +24,7 @@ MODEL = "__MODEL__"
 DTYPE = "__DTYPE__"
 SEED = "__SEED__"
 MAXPIX = "__MAXPIX__"
+SHARD = "__SHARD__"
 
 subprocess.run([sys.executable, "-m", "pip", "install", "-q",
                 "transformers==4.51.3", "accelerate", "qwen-vl-utils"], check=True)
@@ -57,6 +58,8 @@ cmd = [sys.executable, "job.py",
        "--conditions", CONDITIONS, "--seed", SEED, "--max-pixels", MAXPIX]
 if LIMIT:
     cmd += ["--limit", LIMIT]
+if SHARD:
+    cmd += ["--shard", SHARD]
 if caches:
     cmd += ["--cache", ",".join(caches)]
 print("running:", " ".join(cmd), flush=True)

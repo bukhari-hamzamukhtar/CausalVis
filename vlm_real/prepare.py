@@ -26,9 +26,13 @@ CODE_SLUG = "causalvis-real-code"
 CCD = "asefjamilajwad/car-crash-dataset-ccd"
 
 JOBS = {
-    # name: conditions, clips (0 = all), hours
-    "smoke": ("full,pre,blind", 8, 1.0),
-    "main": ("full,pre,blind", 0, 11.0),
+    # name: conditions, clips (0 = all), hours, shard ("" = the whole set)
+    # At 448 x 448 a reply takes about 33 s, so 400 clips is over seven hours in one
+    # session. Two shards take every other clip, which keeps the mix of day, night and
+    # weather the same in both, and run side by side.
+    "smoke": ("full,pre,blind", 8, 1.0, ""),
+    "s0": ("full,pre,blind", 0, 11.0, "0/2"),
+    "s1": ("full,pre,blind", 0, 11.0, "1/2"),
 }
 
 
@@ -70,14 +74,15 @@ def main():
     template = open(os.path.join(HERE, "kernel_run.py"), encoding="utf-8").read()
     n_clips = len({i["clip"] for i in
                    json.load(open(os.path.join(HERE, "questions_ccd.json"), encoding="utf-8"))})
-    for job, (conds, limit, hours) in JOBS.items():
+    for job, (conds, limit, hours, shard) in JOBS.items():
         kdir = os.path.join(build, "kernels", job)
         os.makedirs(kdir, exist_ok=True)
         code = (template.replace("__JOB__", job).replace("__CONDITIONS__", conds)
                 .replace("__LIMIT__", "" if not limit else str(limit))
                 .replace("__HOURS__", str(hours)).replace("__MODEL__", a.model)
                 .replace("__DTYPE__", a.dtype).replace("__SEED__", str(a.seed))
-                .replace("__MAXPIX__", str(a.max_pixels)))
+                .replace("__MAXPIX__", str(a.max_pixels))
+                .replace("__SHARD__", shard))
         open(os.path.join(kdir, "run.py"), "w", encoding="utf-8").write(code)
         meta = {"id": "%s/causalvis-real-%s" % (a.user, job),
                 "title": "causalvis-real-%s" % job, "code_file": "run.py",
@@ -86,8 +91,8 @@ def main():
                 "machine_shape": a.machine, "dataset_sources": sources,
                 "competition_sources": [], "kernel_sources": [], "model_sources": []}
         json.dump(meta, open(os.path.join(kdir, "kernel-metadata.json"), "w"), indent=2)
-        print("kernel %-6s %s | clips %s of %d | %.1f h"
-              % (job, conds, limit or "all", n_clips, hours))
+        print("kernel %-6s %s | clips %s of %d | shard %-4s | %.1f h"
+              % (job, conds, limit or "all", n_clips, shard or "-", hours))
     print("built", build)
 
 
