@@ -14,6 +14,7 @@ Every number is recomputed here from the answer files. Nothing is typed in by ha
 
 import argparse
 import json
+import math
 import os
 import sys
 
@@ -72,6 +73,13 @@ def stats(got, truth, clips):
             "n": len(both),
         }
         out[i]["gap"] = out[i]["yes_full"] - out[i]["yes_pre"]
+        # the two windows are the same clip, so the comparison is paired: count the
+        # clips the crash alone moves, each way, and test that difference
+        b = sum(1 for c in both
+                if got[(c, "full")][i] == "yes" and got[(c, "pre")][i] == "no")
+        d = sum(1 for c in both
+                if got[(c, "full")][i] == "no" and got[(c, "pre")][i] == "yes")
+        out[i].update(b=b, d=d, z=(b - d) / math.sqrt(b + d) if b + d else 0.0)
     return out
 
 
@@ -117,8 +125,7 @@ def main():
     T(0.07, 0.748, "It is reading the picture", fontsize=11, fontweight="bold")
     T(0.07, 0.726, "Accuracy over the two windows pooled, against the best constant answer:",
       fontsize=9.5)
-    rows = [(3, "it is night"), (4, "the road is wet or snowy"),
-            (5, "the camera is on a road"), (6, "the footage is a cartoon")]
+    rows = [(3, "it is night"), (4, "the road is wet or snowy")]
     y = 0.700
     T(0.085, y, "statement", fontsize=8.5, fontweight="bold", color="#555555")
     T(0.52, y, "model", fontsize=8.5, fontweight="bold", color="#555555")
@@ -130,10 +137,13 @@ def main():
           family="DejaVu Sans Mono", color="#2e6b3e")
         T(0.65, yy, "%.1f%%" % s[i - 1]["trivial"], fontsize=9.5,
           family="DejaVu Sans Mono", color="#777777")
-    T(0.07, 0.600,
-      "This is the part that did not happen on rendered video. Here the model is plainly using the\n"
-      "frames, so anything that follows is not a model refusing to look.",
-      fontsize=9, color="#444444", linespacing=1.5)
+    T(0.07, 0.632,
+      "Two further statements have one right answer on every clip: the camera is on a road, and the\n"
+      "footage is not a cartoon. It answers both correctly on %.1f%% and %.1f%% of clips. No single\n"
+      "constant reply can get both, so it is reading the picture, which is the part that did not happen\n"
+      "on rendered video. What follows is therefore not a model refusing to look."
+      % (s[4]["acc"], s[5]["acc"]),
+      fontsize=9, linespacing=1.6)
 
     T(0.07, 0.556, "It is not reading the crash", fontsize=11, fontweight="bold")
     T(0.07, 0.534,
@@ -156,11 +166,14 @@ def main():
                 va="center", fontsize=9, fontweight="bold")
 
     T(0.07, 0.355,
-      "The answer moves in the right direction by %.0f points, so the crash is not invisible to it.\n"
-      "But it says a collision happens on %.0f%% of clips that contain no collision at all, and over the\n"
-      "two windows its accuracy is %.1f%%, against %.1f%% for ignoring the video and always saying the\n"
-      "same thing. On %.0f%% of clips the answer does not change when the crash is taken out."
-      % (s[0]["gap"], s[0]["yes_pre"], s[0]["acc"], s[0]["trivial"], 100 - s[0]["changed"]),
+      "The answer leans the right way by %.0f points and the lean is not reliable. Both windows are\n"
+      "the same clip, so the test is paired: taking the crash out turns the answer from yes to no on\n"
+      "%d clips and from no to yes on %d others, a net %d of %d (z = %.2f, p = %.2f). It reports a collision\n"
+      "on %.0f%% of clips that contain none, and over both windows it scores %.1f%% where ignoring the\n"
+      "video and always saying the same thing scores %.1f%%."
+      % (s[0]["gap"], s[0]["b"], s[0]["d"], s[0]["b"] - s[0]["d"], s[0]["n"], s[0]["z"],
+         math.erfc(abs(s[0]["z"]) / math.sqrt(2)), s[0]["yes_pre"], s[0]["acc"],
+         s[0]["trivial"]),
       fontsize=9, linespacing=1.6)
 
     T(0.07, 0.272, "Blind, it declines instead of guessing", fontsize=11, fontweight="bold")
@@ -177,7 +190,7 @@ def main():
     T(0.07, 0.175, "Why it matters", fontsize=11, fontweight="bold")
     T(0.07, 0.153,
       "A model that reads the weather off a dashcam at %.0f%% and tells night from day at %.0f%% looks\n"
-      "grounded, and on the one question a driving system cares about it is close to a coin toss. Accuracy\n"
+      "grounded, and on the one question a driving system cares about it is at chance. Accuracy\n"
       "on easy visible attributes is not evidence that the event was seen. The two windows here cost\n"
       "nothing to build: the second is the same clip, cut short. Any video dataset with a timestamped\n"
       "event can be split the same way, with no new annotation, and any deployment can ask whether its\n"
