@@ -323,7 +323,7 @@ def fig3():
     axb.annotate("learned (ours)", (0.0629, 90.5), (0.0665, 90.95), fontsize=7, fontweight="bold", va="center")
     axb.annotate("straight + friction", (0.0945, 90.9), (0.0905, 92.15), fontsize=7, va="center", ha="center")
     axb.annotate("straight lines", (0.1125, 91.4), (0.1150, 92.6), fontsize=7, va="center", ha="right")
-    axb.text(0.1165, 86.7, "order reverses; it reverses back under\nthe calibrated detector (Supp. D)",
+    axb.text(0.1165, 86.7, "ranking is the reverse of (a);\nthe detector decides it, see the caption",
              fontsize=6.5, color=TXT2, ha="right", va="bottom", linespacing=1.25)
     for ax in (axa, axb):
         ax.set_xlabel("Rollout error at 40 frames on VAL-A (lower is better)", fontsize=7.5, labelpad=3)
